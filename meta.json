@@ -1,0 +1,118 @@
+{
+  "features": [
+    "run_hours",
+    "temp_c",
+    "vib_mm_s",
+    "press_bar",
+    "rpm",
+    "noise_db",
+    "current_a",
+    "dust_mg",
+    "oil_visc",
+    "load_pct"
+  ],
+  "labels": {
+    "run_hours": "가동시간(h)",
+    "temp_c": "온도(℃)",
+    "vib_mm_s": "진동(mm/s)",
+    "press_bar": "압력(bar)",
+    "rpm": "회전수(rpm)",
+    "noise_db": "소음(dB)",
+    "current_a": "전류(A)",
+    "dust_mg": "분진농도(mg)",
+    "oil_visc": "윤활유 점도",
+    "load_pct": "부하율(%)"
+  },
+  "importances": {
+    "run_hours": 0.0414,
+    "temp_c": 0.3918,
+    "vib_mm_s": 0.0278,
+    "press_bar": 0.0031,
+    "rpm": 0.0142,
+    "noise_db": 0.0212,
+    "current_a": 0.0227,
+    "dust_mg": 0.0325,
+    "oil_visc": 0.0401,
+    "load_pct": 0.4052
+  },
+  "normal_mean": {
+    "run_hours": 2396.145,
+    "temp_c": 74.792,
+    "vib_mm_s": 1.54,
+    "press_bar": 5.088,
+    "rpm": 2012.513,
+    "noise_db": 75.367,
+    "current_a": 54.528,
+    "dust_mg": 32.048,
+    "oil_visc": 81.944,
+    "load_pct": 63.268
+  },
+  "normal_std": {
+    "run_hours": 1435.971,
+    "temp_c": 10.22,
+    "vib_mm_s": 0.876,
+    "press_bar": 0.804,
+    "rpm": 130.0,
+    "noise_db": 3.489,
+    "current_a": 5.242,
+    "dust_mg": 15.389,
+    "oil_visc": 12.394,
+    "load_pct": 6.366
+  },
+  "slider": {
+    "run_hours": {
+      "min": 266.98,
+      "max": 8728.71,
+      "default": 2676.5
+    },
+    "temp_c": {
+      "min": 56.4,
+      "max": 123.0,
+      "default": 75.65
+    },
+    "vib_mm_s": {
+      "min": 0.16,
+      "max": 5.14,
+      "default": 1.64
+    },
+    "press_bar": {
+      "min": 3.29,
+      "max": 6.84,
+      "default": 5.16
+    },
+    "rpm": {
+      "min": 1678.9,
+      "max": 2346.04,
+      "default": 2015.5
+    },
+    "noise_db": {
+      "min": 68.0,
+      "max": 87.8,
+      "default": 75.9
+    },
+    "current_a": {
+      "min": 41.29,
+      "max": 72.4,
+      "default": 55.35
+    },
+    "dust_mg": {
+      "min": 9.9,
+      "max": 91.5,
+      "default": 31.5
+    },
+    "oil_visc": {
+      "min": 29.8,
+      "max": 102.8,
+      "default": 80.15
+    },
+    "load_pct": {
+      "min": 44.9,
+      "max": 89.0,
+      "default": 64.4
+    }
+  },
+  "metrics": {
+    "accuracy": 0.905,
+    "auc": 0.961
+  }
+}
